@@ -97,13 +97,25 @@
 ## Live Chat
 
 ### View
+- As a registered user and a member of a server:
+    - When I'm in a channel in the server:
+        - I want to be able to view the live chat and message history
 
 ### Create
+- As a registered user and a member of a server:
+    - When I'm in a channel in the server:
+        - I want to be able to chat with other users
 
 
-## Direct Messaging
+## Direct Messaging via Private Servers
 
 ### View
+- As a registered user:
+    - When I'm in my home directory:
+        - I want to be able to view direct messages that other users have sent me
 
 ### Create
-
+- As a registered user:
+    - When I'm in my home directory:
+        - I want to be able to initiate a direct message with another user
+            - Given their username
