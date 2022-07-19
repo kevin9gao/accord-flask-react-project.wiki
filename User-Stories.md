@@ -73,12 +73,25 @@
 ## Channels Within Servers
 
 ### View
+- As a registered user and a member of a server:
+    - When I'm in the server:
+        - I want to be able to view the list of channels in a navbar fashion
 
 ### Create
+- As a registered user and a owner of a server:
+    - When I'm in the server:
+        - I want to be able to create new channels
 
 ### Update
+- As a registered user and a owner of a server:
+    - When I'm in the server:
+        - I want to be able to edit previously made channels
+            - I would like to change details such as channel name and channel topic
 
 ### Delete
+- As a registered user and a owner of a server:
+    - When I'm in the server:
+        - I want to be able to delete channels
 
 
 ## Live Chat
