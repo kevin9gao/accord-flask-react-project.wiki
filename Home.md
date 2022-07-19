@@ -1,0 +1,1 @@
+Welcome to the accord-flask-react-project wiki! Accord is a Discord clone that runs on Flask and React.
