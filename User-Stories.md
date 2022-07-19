@@ -47,15 +47,27 @@
         - As a logged in user: 
             - If I click the **Join** button on a server, I will be sent an invite to the server
                 - I can click "Accept Invite" or "Cancel"
-- As a logged in users:
-    - When I'm on the navbar 
-
+- As a logged in user:
+    - When I'm on the navbar:
+        - I want to see all the servers that I have joined
+        - I want to see the "Explore" tab to find new servers to join
 
 ### Create
+- As a registered user:
+    - When I'm on the navbar:
+        - I want to see the "Create a Server" button to create my own server
+            - Upon creation, the newly created server should appear in my navbar
 
 ### Update
+- As a registered user and an owner of a server:
+    - When I'm in my own server:
+        - I want to be able to edit details about the server
+            - Such as server name and description
 
 ### Delete
+- As a registered user and an owner of a server:
+    - When I'm in my own server:
+        - I want to be able to delete the server
 
 
 ## Channels Within Servers
