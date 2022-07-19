@@ -38,6 +38,15 @@
 ## Servers
 
 ### View
+- As a user, I want to browse different servers that other users have created.
+    - When I'm on the `/all` servers page:
+        - As an unregistered and unauthorized user:
+            - If I click the **Join** button on a server, I will be redirected to the `/login` page
+            - If I don't have an account already, I can click the "Do not have an account?" button to create a new account
+        - As a logged in user: 
+            - If I click the **Join** button on a server, I will be sent an invite to the server
+                - I can click "Accept Invite" or "Cancel"
+
 
 ### Create
 
