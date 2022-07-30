@@ -1,6 +1,6 @@
 
 # User Auth
-* ``GET /auth/``
+* GET /auth/
   * authenticates user
 * ``POST /auth/login``
   * Logs a user in
