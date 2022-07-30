@@ -1,1 +1,3 @@
-![accord database schema](https://user-images.githubusercontent.com/100536560/181384957-1b5d885a-0665-4a31-bd82-d211f2baa402.png)
+
+![Screen Shot 2022-07-30 at 12 47 02 PM](https://user-images.githubusercontent.com/100899731/181933551-245f8047-eddf-4579-a944-28dd3f337a7f.png)
+
