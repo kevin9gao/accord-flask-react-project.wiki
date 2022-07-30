@@ -7,10 +7,9 @@
 
 # Channels Within Servers
 
-* When a server is created, a general channel is automatically created.
-* The server owner may create new channels within servers.
-* The server owner may edit channels within servers.
-* The server owner may delete channels within servers.
+* Any users belonging to a server can create new channels within servers.
+* Users may edit channels within servers.
+* Users may delete channels within servers.
 
 # Live Chat
 
@@ -19,5 +18,5 @@
 
 # Direct Messaging via Private Servers
 
-* Logged in users may send direct messages to other logged in users.
+* Logged in users may send direct messages to other users.
 * Logged in users may view direct messages from other users.
