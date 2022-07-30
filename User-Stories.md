@@ -40,17 +40,16 @@
 
 ### View
 - As a user, I want to browse different servers that other users have created.
-    - When I'm on the `/all` servers page:
+    - When I'm on the `/discover` servers page:
         - As an unregistered and unauthorized user:
-            - If I click the **Join** button on a server, I will be redirected to the `/login` page
-            - If I don't have an account already, I can click the "Do not have an account?" button to create a new account
+            - If I click the **Join** button on a server, I will be redirected to the `/signup` page
+            - If I already have an account already, I can click the login link
         - As a logged in user: 
-            - If I click the **Join** button on a server, I will be sent an invite to the server
-                - I can click "Accept Invite" or "Cancel"
+            - If I click the **Join** button on a server, I will become a member of that server
+                - I can click "Join" or "Cancel"
 - As a logged in user:
-    - When I'm on the navbar:
-        - I want to see all the servers that I have joined
-        - I want to see the "Explore" tab to find new servers to join
+        - I want to see all the servers that I have joined on my navbar
+        - I want to see the "Explore" tab on my navbar to find new servers to join
 
 ### Create
 - As a registered user:
@@ -78,18 +77,18 @@
         - I want to be able to view the list of channels in a navbar fashion
 
 ### Create
-- As a registered user and a owner of a server:
+- As a registered user a server:
     - When I'm in the server:
         - I want to be able to create new channels
 
 ### Update
-- As a registered user and a owner of a server:
+- As a registered user of a server:
     - When I'm in the server:
         - I want to be able to edit previously made channels
-            - I would like to change details such as channel name and channel topic
+            - I would like to change details such as channel name 
 
 ### Delete
-- As a registered user and a owner of a server:
+- As a registered user of a server:
     - When I'm in the server:
         - I want to be able to delete channels
 
@@ -98,24 +97,24 @@
 
 ### View
 - As a registered user and a member of a server:
-    - When I'm in a channel in the server:
+    - When I'm in a channel of a server:
         - I want to be able to view the live chat and message history
 
 ### Create
 - As a registered user and a member of a server:
-    - When I'm in a channel in the server:
-        - I want to be able to chat with other users
+    - When I'm in a channel of a server:
+        - I want to be able to send live chat messages to other users
 
 
 ## Direct Messaging via Private Servers
 
 ### View
 - As a registered user:
-    - When I'm in my home directory:
+    - When I'm in my home directory/private server:
         - I want to be able to view direct messages that other users have sent me
 
 ### Create
 - As a registered user:
-    - When I'm in my home directory:
+    - When I'm in my home directory/private server:
         - I want to be able to initiate a direct message with another user
             - Given their username
