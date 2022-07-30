@@ -8,23 +8,23 @@
 ## Log Out
 - Button displayed on every page in the nav bar
 
-# Servers /Home Page
-- /all-servers
+# Servers
+- /discover
   - Page to see all the available servers to join
-  - "Join" button is beneath each server 
-    - If the user is not logged in, modal with the login form pops up with the link "Don't have an account? Sign Up here"
+  - When clicking on a server, a modal will pop up asking if the user would like to "Join" 
+    - If the user is not logged in, the user will be redirected to the sign up page
 
 # Channels
-- /channels/:serverId/:channelId
-  - Every time the user clicks on a server, the "general" channel pops up with live chat shown 
-  - Every time the user clicks on a channel, the live chat screen changes 
+- /channels/:serverId/:channelId 
+  - Every time the user enters a server and clicks on a channel, the live chat will appear
 
-- /channels/:userId
-  - Blank page for now...
+# Direct Messages(Private Server)/Home
+- /channels/@me/
+  - Upon logging in, users will be redirected to their private server where they can send direct messages
+  - The logged in user can click on a user that they want to send a direct message to 
+    - they will be redirected to /channels/@me/:recipientId and the live messaging component will appear
 
-# Direct Messages
-- /channels/:userId/:messagesId
-  - Every time the user clicks on a "Create DM" button, they can enter the username of another user to initiate a Direct Message with them
+
 
 
 
